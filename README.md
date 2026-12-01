@@ -1,23 +1,22 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0052D4,100:4364F7&height=200&section=header&text=Thiago%20Lopes&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Engenharia%20de%20Software&descAlignY=58&descSize=20" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Thiago%20Lopes&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenharia%20de%20Software%20%7C%20Full-Stack&descAlignY=58&descSize=20" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+em+forma%C3%A7%C3%A3o;Apaixonado+por+Back-end+e+APIs;Sempre+aprendendo+algo+novo!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desenvolvimento+Back-end+e+APIs;Sistemas+Web+e+Mobile;Arquitetura+MVC+e+Containers" alt="Typing SVG" />
   </a>
 </div>
 
 <br>
 
 ### 👨‍💻 Sobre mim
-Sou estudante de Engenharia de Software, atualmente no **6º semestre**. Focado em construir soluções completas (Full-stack), tenho grande interesse em arquitetura de APIs, bancos de dados e boas práticas de desenvolvimento. Estou sempre em busca de novos desafios para evoluir minhas habilidades técnicas e criar projetos que gerem impacto real.
+Estudante de Engenharia de Software (6º semestre) focado em desenvolvimento Full-stack. Tenho experiência prática na construção de APIs (Python/Flask e Node.js), interfaces (TSX/React) e modelagem de bancos de dados relacionais. Busco aplicar boas práticas de arquitetura, conteinerização com Docker e código limpo em todos os projetos acadêmicos e pessoais.
 
 <br>
 
-### 🛠️ Minhas Tecnologias
+### 🛠️ Stack Tecnológica
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
@@ -25,7 +24,7 @@ Sou estudante de Engenharia de Software, atualmente no **6º semestre**. Focado 
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </div>
 
 <br>
@@ -65,7 +64,5 @@ Sou estudante de Engenharia de Software, atualmente no **6º semestre**. Focado 
 <br>
 
 <div align="center">
-  <i>Desenvolvido com dedicação e muito energético ⚡ por Thiago Lopes de França.</i>
+  <i>Thiago Lopes de França · Desenvolvedor Full-Stack</i>
 </div>
-
- 
