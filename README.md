@@ -31,10 +31,9 @@ Estudante de Engenharia de Software (6º semestre) focado em desenvolvimento Ful
 
 ### 📊 Estatísticas do GitHub
 <div align="center">
-  <a href="https://github.com/Tsumakyy">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Tsumakyy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tsumakyy&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tsumakyy&theme=tokyonight" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tsumakyy&theme=tokyonight" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tsumakyy&theme=tokyonight" width="48%" />
 </div>
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tsumakyy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -44,22 +43,10 @@ Estudante de Engenharia de Software (6º semestre) focado em desenvolvimento Ful
 
 ### 🚀 Projetos em Destaque
 
-<div align="center">
-  <a href="https://github.com/Tsumakyy/DevWebPet">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tsumakyy&repo=DevWebPet&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Tsumakyy/MVC---Flask">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tsumakyy&repo=MVC---Flask&theme=tokyonight&hide_border=true" />
-  </a>
-</div>
-<div align="center">
-  <a href="https://github.com/Tsumakyy/rotasmobile">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tsumakyy&repo=rotasmobile&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Tsumakyy/API-FRAMEWORKS-FULLSTACK">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tsumakyy&repo=API-FRAMEWORKS-FULLSTACK&theme=tokyonight&hide_border=true" />
-  </a>
-</div>
+- 🐍 **[MVC---Flask](https://github.com/Tsumakyy/MVC---Flask)**: Implementação de arquitetura MVC utilizando microframework Flask e Python.
+- 🌐 **[DevWebPet](https://github.com/Tsumakyy/DevWebPet)**: Desenvolvimento Web front-end focado em HTML e boas práticas.
+- 📱 **[rotasmobile](https://github.com/Tsumakyy/rotasmobile)**: Aplicação mobile para gerenciamento de rotas (TSX).
+- ⚙️ **[API-FRAMEWORKS-FULLSTACK](https://github.com/Tsumakyy/API-FRAMEWORKS-FULLSTACK)**: Construção de APIs robustas e integração Full-stack.
 
 <br>
 
