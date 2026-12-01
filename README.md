@@ -67,3 +67,5 @@ Sou estudante de Engenharia de Software, atualmente no **6º semestre**. Focado 
 <div align="center">
   <i>Desenvolvido com dedicação e muito energético ⚡ por Thiago Lopes de França.</i>
 </div>
+
+ 
